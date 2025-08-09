@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663984524439",
+    "project_id": "keuangan-c49ae",
+    "storage_bucket": "keuangan-c49ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663984524439:android:3648155b315fdf04086dd2",
+        "android_client_info": {
+          "package_name": "com.company.keuangan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuw_B5XmLHxozD7azP89N18Uv12f6Id5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
